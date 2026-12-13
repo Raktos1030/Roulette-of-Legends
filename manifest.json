@@ -1,0 +1,28 @@
+{
+ "format": 1,
+ "patch": "26.24",
+ "generated": "2026-12-13",
+ "ddragon": "16.24.1",
+ "files": {
+  "stats.json": {
+   "sha256": "e9a71f2ce3bbd4932e27f85dfb664aa21e24574686d0331021dc0d1e28a6632c",
+   "size": 3119988
+  },
+  "compo.json": {
+   "sha256": "82d0d33d1ac78ec3d564c09b233d272263ca0eaddc059235e431a6e8485c3439",
+   "size": 1495631
+  },
+  "champions.json": {
+   "sha256": "b946790663f58d29916ee8aae80573728a6af4a42918bfae06f3ff318cadef4c",
+   "size": 6692
+  },
+  "items.json": {
+   "sha256": "1def3a36aa17395c0a6a0d086c1640f0bb4cd9d8368dc238c7da0ab6605634d0",
+   "size": 21045
+  },
+  "runes.json": {
+   "sha256": "195440fba502b93198d70880f234cdf2d76688043276bdcfc2e604e3259c550d",
+   "size": 5878
+  }
+ }
+}
